@@ -56,7 +56,7 @@ The system is designed as a foundation for wearable gait monitoring, movement an
 
 ## System Architecture
 
-![System Diagram](system_diagram.png)
+![System Diagram](system_diagram.png.svg)
 ```text
 MPU-6050 IMU
    ↓
@@ -70,3 +70,4 @@ ESP32
    └── Web server + JSON data endpoint
    ↓
 Wi-Fi dashboard in browser
+```
